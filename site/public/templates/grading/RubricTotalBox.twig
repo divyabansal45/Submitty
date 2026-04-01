@@ -1,10 +1,19 @@
 {#
+TODO: This file is planned for migration to Vue.js ScoreBox component.
+See Issue #12665
+
 Required Parameters:
 -total
 -extra_credit
 -decimal_precision
 
 #}
+<div id="score-box-app"
+     data-total="{{ total }}"
+     data-extra-credit="{{ extra_credit }}"
+     data-decimal="{{ decimal_precision }}">
+</div>
+
 <div class="box-title badge-container">
     <strong id="score_total" class="badge green-background" data-testid="score-total">
         {{ total|round(decimal_precision) }} ({{ extra_credit|round(decimal_precision) }})
